@@ -6,7 +6,7 @@
     "Hiyuki",
     "Youhu"
   ],
-  "totalCodes": 1,
+  "totalCodes": 2,
   "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Chixia_Hiyuki_Youhu.json",
   "codes": [
     {
@@ -60,6 +60,59 @@
           }
         ],
         "notes": "4/6链绯雪单人刷4C队 \n一号位绯雪 二号位釉瑚 三号位赤霞 \n大世界boss最好手动跑过去 再开始刷 \n刷的设置里关闭使用解放共鸣"
+      }
+    },
+    {
+      "filename": "Chixia_Hiyuki_Youhu_楽山_1.1.0.zip",
+      "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Chixia_Hiyuki_Youhu_%E6%A5%BD%E5%B1%B1_1.1.0.zip",
+      "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Chixia_Hiyuki_Youhu_%E6%A5%BD%E5%B1%B1_1.1.0.zip",
+      "name": "Chixia_Hiyuki_Youhu",
+      "description": "4/6链绯雪单人刷4C队\n场景：刷4C\n样本：40绯雪 00釉瑚 00炽霞\n位置：1号位绯雪 2号位釉瑚 3号位炽霞\n共效：不要求\n只打绯雪，釉瑚炽霞只凑人数，不切人，不放二段大招\n实机已跑通：刷波莱莫斯，重新挑战后一只约13~17秒\nv1.1.0：声骸、强化重击好了就放；优化变身判定，减少空按R（这处未实机）\n大世界boss最好手动跑过去 再开始刷\n刷的设置里关闭使用解放共鸣",
+      "author": "楽山",
+      "version": "1.1.0",
+      "team": "Chixia, Hiyuki, Youhu",
+      "members": [
+        "Chixia",
+        "Hiyuki",
+        "Youhu"
+      ],
+      "size": 11278,
+      "sizeFormatted": "11.01 KB",
+      "timestamp": 1797957551,
+      "modifiedAt": "2026-12-22T16:39:11.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "farm4c"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Hiyuki",
+            "chain": 4,
+            "weapon": "any",
+            "weapon_name": "",
+            "refine": null,
+            "er": null
+          },
+          {
+            "char": "Youhu",
+            "chain": 0,
+            "weapon": "any",
+            "weapon_name": "",
+            "refine": null,
+            "er": null
+          },
+          {
+            "char": "Chixia",
+            "chain": 0,
+            "weapon": "any",
+            "weapon_name": "",
+            "refine": null,
+            "er": null
+          }
+        ],
+        "notes": "4/6链绯雪单人刷4C队\n只打绯雪，釉瑚炽霞只凑人数，不切人，不放二段大招\n实机已跑通：刷波莱莫斯，重新挑战后一只约13~17秒\nv1.1.0：声骸、强化重击好了就放；优化变身判定，减少空按R（这处未实机）\n大世界boss最好手动跑过去 再开始刷\n刷的设置里关闭使用解放共鸣"
       }
     }
   ]
