@@ -1,0 +1,67 @@
+{
+  "team": "Aemeath, Anna, Mornye",
+  "slug": "Aemeath_Anna_Mornye",
+  "members": [
+    "Aemeath",
+    "Anna",
+    "Mornye"
+  ],
+  "totalCodes": 1,
+  "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Aemeath_Anna_Mornye.json",
+  "codes": [
+    {
+      "filename": "Aemeath_Anna_Mornye_楽山_0.1.3.zip",
+      "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Aemeath_Anna_Mornye_%E6%A5%BD%E5%B1%B1_0.1.3.zip",
+      "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Aemeath_Anna_Mornye_%E6%A5%BD%E5%B1%B1_0.1.3.zip",
+      "name": "Aemeath_Anna_Mornye",
+      "description": "爱安莫25s轮椅轴（安娜震谐模态）\n场景：矩阵/深塔\n样本：61爱弥斯 00安娜 00莫宁\n位置：1号位爱弥斯 2号位安娜 3号位莫宁\n共效：爱弥斯118 安娜124 莫宁260\n武器：安娜 大月卡武器 5精 / 莫宁 异响或者专武皆可 1精\n比较稳定的队伍，可以作为琳奈的替代",
+      "author": "楽山",
+      "version": "0.1.3",
+      "team": "Aemeath, Anna, Mornye",
+      "members": [
+        "Aemeath",
+        "Anna",
+        "Mornye"
+      ],
+      "size": 58774,
+      "sizeFormatted": "57.4 KB",
+      "timestamp": 1797993388,
+      "modifiedAt": "2026-12-23T02:36:28.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "Aemeath",
+            "chain": 6,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 118
+          },
+          {
+            "char": "Anna",
+            "chain": 0,
+            "weapon": "other",
+            "weapon_name": "大月卡武器",
+            "refine": 5,
+            "er": 124
+          },
+          {
+            "char": "Mornye",
+            "chain": 0,
+            "weapon": "other",
+            "weapon_name": "异响或者专武皆可",
+            "refine": 1,
+            "er": 260
+          }
+        ],
+        "notes": "爱安莫25s轮椅轴（安娜震谐模态）\n比较稳定的队伍，可以作为琳奈的替代"
+      }
+    }
+  ]
+}

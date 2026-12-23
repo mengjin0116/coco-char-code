@@ -6,7 +6,7 @@
     "Shorekeeper",
     "Suoming"
   ],
-  "totalCodes": 3,
+  "totalCodes": 4,
   "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Hsin_Shorekeeper_Suoming.json",
   "codes": [
     {
@@ -115,6 +115,60 @@
           }
         ],
         "notes": "心锁守轮椅轴\n实机已跑通，容错很多，复现简单\n备注：轻云/新的心套装皆可"
+      }
+    },
+    {
+      "filename": "Hsin_Shorekeeper_Suoming_楽山_2.0.1.zip",
+      "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Hsin_Shorekeeper_Suoming_%E6%A5%BD%E5%B1%B1_2.0.1.zip",
+      "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Hsin_Shorekeeper_Suoming_%E6%A5%BD%E5%B1%B1_2.0.1.zip",
+      "name": "Hsin_Shorekeeper_Suoming",
+      "description": "心锁守轮椅轴\n样本：61心01锁21守\n共效：心125锁（轻云/新的心套装皆可）130守260\n位置：一号位守岸人 二号位锁瞑 三号位心\n实机已跑通，容错很多，复现简单\nv2.0.1 更新：\n修复了战斗结束后角色还会继续攻击、不会及时停止的问题。",
+      "author": "楽山",
+      "version": "2.0.1",
+      "team": "Hsin, Shorekeeper, Suoming",
+      "members": [
+        "Hsin",
+        "Shorekeeper",
+        "Suoming"
+      ],
+      "size": 68864,
+      "sizeFormatted": "67.25 KB",
+      "timestamp": 1798026308,
+      "modifiedAt": "2026-12-23T11:45:08.000Z",
+      "details": {
+        "version": 1,
+        "scenes": [
+          "matrix",
+          "tower"
+        ],
+        "any_slot": false,
+        "members": [
+          {
+            "char": "ShoreKeeper",
+            "chain": 2,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 260
+          },
+          {
+            "char": "Suoming",
+            "chain": 0,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 130
+          },
+          {
+            "char": "Hsin",
+            "chain": 6,
+            "weapon": "signature",
+            "weapon_name": "",
+            "refine": 1,
+            "er": 125
+          }
+        ],
+        "notes": "心锁守轮椅轴\n实机已跑通，容错很多，复现简单\n备注：轻云/新的心套装皆可\nv2.0.1 更新：\n修复了战斗结束后角色还会继续攻击、不会及时停止的问题。"
       }
     },
     {

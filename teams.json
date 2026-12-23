@@ -2,8 +2,8 @@
   "repository": "wk321425/coco-ww-char-code",
   "pageUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main",
   "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams.json",
-  "totalTeams": 53,
-  "totalCodes": 74,
+  "totalTeams": 55,
+  "totalCodes": 79,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -53,6 +53,73 @@
           "sizeFormatted": "6.68 KB",
           "timestamp": 1791740299,
           "modifiedAt": "2026-10-11T17:38:19.000Z"
+        }
+      ]
+    },
+    {
+      "team": "Aemeath, Anna, Mornye",
+      "slug": "Aemeath_Anna_Mornye",
+      "members": [
+        "Aemeath",
+        "Anna",
+        "Mornye"
+      ],
+      "totalCodes": 1,
+      "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Aemeath_Anna_Mornye.json",
+      "codes": [
+        {
+          "filename": "Aemeath_Anna_Mornye_楽山_0.1.3.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Aemeath_Anna_Mornye_%E6%A5%BD%E5%B1%B1_0.1.3.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Aemeath_Anna_Mornye_%E6%A5%BD%E5%B1%B1_0.1.3.zip",
+          "name": "Aemeath_Anna_Mornye",
+          "description": "爱安莫25s轮椅轴（安娜震谐模态）\n场景：矩阵/深塔\n样本：61爱弥斯 00安娜 00莫宁\n位置：1号位爱弥斯 2号位安娜 3号位莫宁\n共效：爱弥斯118 安娜124 莫宁260\n武器：安娜 大月卡武器 5精 / 莫宁 异响或者专武皆可 1精\n比较稳定的队伍，可以作为琳奈的替代",
+          "author": "楽山",
+          "version": "0.1.3",
+          "team": "Aemeath, Anna, Mornye",
+          "members": [
+            "Aemeath",
+            "Anna",
+            "Mornye"
+          ],
+          "size": 58774,
+          "sizeFormatted": "57.4 KB",
+          "timestamp": 1797993388,
+          "modifiedAt": "2026-12-23T02:36:28.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Aemeath",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 118
+              },
+              {
+                "char": "Anna",
+                "chain": 0,
+                "weapon": "other",
+                "weapon_name": "大月卡武器",
+                "refine": 5,
+                "er": 124
+              },
+              {
+                "char": "Mornye",
+                "chain": 0,
+                "weapon": "other",
+                "weapon_name": "异响或者专武皆可",
+                "refine": 1,
+                "er": 260
+              }
+            ],
+            "notes": "爱安莫25s轮椅轴（安娜震谐模态）\n比较稳定的队伍，可以作为琳奈的替代"
+          }
         }
       ]
     },
@@ -1728,23 +1795,23 @@
       "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Chixia_Hiyuki_Youhu.json",
       "codes": [
         {
-          "filename": "Chixia_Hiyuki_Youhu_楽山_1.0.0.zip",
-          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Chixia_Hiyuki_Youhu_%E6%A5%BD%E5%B1%B1_1.0.0.zip",
-          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Chixia_Hiyuki_Youhu_%E6%A5%BD%E5%B1%B1_1.0.0.zip",
+          "filename": "Chixia_Hiyuki_Youhu_楽山_1.1.0.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Chixia_Hiyuki_Youhu_%E6%A5%BD%E5%B1%B1_1.1.0.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Chixia_Hiyuki_Youhu_%E6%A5%BD%E5%B1%B1_1.1.0.zip",
           "name": "Chixia_Hiyuki_Youhu",
-          "description": "4/6链绯雪单人刷4C队 \n一号位绯雪 二号位釉瑚 三号位赤霞 \n大世界boss最好手动跑过去 再开始刷 \n刷的设置里关闭使用解放共鸣",
+          "description": "4/6链绯雪单人刷4C队\n场景：刷4C\n样本：40绯雪 00釉瑚 00炽霞\n位置：1号位绯雪 2号位釉瑚 3号位炽霞\n共效：不要求\n只打绯雪，釉瑚炽霞只凑人数，不切人，不放二段大招\n实机已跑通：刷波莱莫斯，重新挑战后一只约13~17秒\nv1.1.0：声骸、强化重击好了就放；优化变身判定，减少空按R（这处未实机）\n大世界boss最好手动跑过去 再开始刷\n刷的设置里关闭使用解放共鸣",
           "author": "楽山",
-          "version": "1.0.0",
+          "version": "1.1.0",
           "team": "Chixia, Hiyuki, Youhu",
           "members": [
             "Chixia",
             "Hiyuki",
             "Youhu"
           ],
-          "size": 9701,
-          "sizeFormatted": "9.47 KB",
-          "timestamp": 1796975538,
-          "modifiedAt": "2026-12-11T07:52:18.000Z",
+          "size": 11278,
+          "sizeFormatted": "11.01 KB",
+          "timestamp": 1797957551,
+          "modifiedAt": "2026-12-22T16:39:11.000Z",
           "details": {
             "version": 1,
             "scenes": [
@@ -1777,7 +1844,7 @@
                 "er": null
               }
             ],
-            "notes": "4/6链绯雪单人刷4C队 \n一号位绯雪 二号位釉瑚 三号位赤霞 \n大世界boss最好手动跑过去 再开始刷 \n刷的设置里关闭使用解放共鸣"
+            "notes": "4/6链绯雪单人刷4C队\n只打绯雪，釉瑚炽霞只凑人数，不切人，不放二段大招\n实机已跑通：刷波莱莫斯，重新挑战后一只约13~17秒\nv1.1.0：声骸、强化重击好了就放；优化变身判定，减少空按R（这处未实机）\n大世界boss最好手动跑过去 再开始刷\n刷的设置里关闭使用解放共鸣"
           }
         }
       ]
@@ -2128,7 +2195,7 @@
         "Lucilla",
         "Suisui"
       ],
-      "totalCodes": 5,
+      "totalCodes": 6,
       "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Hiyuki_Lucilla_Suisui.json",
       "codes": [
         {
@@ -2291,6 +2358,60 @@
               }
             ],
             "notes": "绯洛穗启动3居循环4居轴\n实机已跑通。v1.1.0 优化：\n1. 绯雪启动轴缩短为 A3→处决(有提示时)/闪避→EE→三居合→重击→R2，开场容错更高\n2. 穗穗启动轴强化E被打断会补按，确认放出才往下走\n3. 穗穗循环轴：回路满了R没亮会继续打到亮；没攒满三格时改普攻；放R前协奏不够先补\n4. 绯雪R2打死怪后先等下一波再切穗穗，不再愣住\n5. 洛瑟拉长按E按录屏校准到完美焦距(0.95s)，对焦期间连点R，回路一满马上开R\n6. 洛瑟拉变奏入场更早按E；变身结束协奏满就切绯雪，不再多A一下\nv1.1.1 优化：\n1. 洛瑟拉对焦成功后等追光结算完(约0.9s)再开R，不再打断追光少拿协奏，保证绯雪能变奏入场\n2. 洛瑟拉判断R是否放出更严格，被特效挡住画面不会误判成已放出而停按R\n3. 洛瑟拉回场时如果还在变身(追忆)状态，会自动长按攻击把照片打完退出，再正常交棒\n4. 修复R刚好在超时前放出时不打变身段、带着变身状态下场的问题"
+          }
+        },
+        {
+          "filename": "Hiyuki_Lucilla_Suisui_楽山_1.1.2.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Hiyuki_Lucilla_Suisui_%E6%A5%BD%E5%B1%B1_1.1.2.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Hiyuki_Lucilla_Suisui_%E6%A5%BD%E5%B1%B1_1.1.2.zip",
+          "name": "Hiyuki_Lucilla_Suisui",
+          "description": "绯洛穗启动3居循环4居轴\n样本：61绯雪00洛00穗\n共效：绯雪127洛瑟拉161穗穗270\n位置：一号位穗穗 二号位洛瑟拉 三号位绯雪\n实机已跑通。v1.1.0 优化：\n1. 绯雪启动轴缩短为 A3→处决(有提示时)/闪避→EE→三居合→重击→R2，开场容错更高\n2. 穗穗启动轴强化E被打断会补按，确认放出才往下走\n3. 穗穗循环轴：回路满了R没亮会继续打到亮；没攒满三格时改普攻；放R前协奏不够先补\n4. 绯雪R2打死怪后先等下一波再切穗穗，不再愣住\n5. 洛瑟拉长按E按录屏校准到完美焦距(0.95s)，对焦期间连点R，回路一满马上开R\n6. 洛瑟拉变奏入场更早按E；变身结束协奏满就切绯雪，不再多A一下\nv1.1.1 优化：\n1. 洛瑟拉对焦成功后等追光结算完(约0.9s)再开R，不再打断追光少拿协奏，保证绯雪能变奏入场\n2. 洛瑟拉判断R是否放出更严格，被特效挡住画面不会误判成已放出而停按R\n3. 洛瑟拉回场时如果还在变身(追忆)状态，会自动长按攻击把照片打完退出，再正常交棒\n4. 修复R刚好在超时前放出时不打变身段、带着变身状态下场的问题\nv1.1.2 更新：\n修复了穗穗（中途借绯雪入场一次）→ 洛瑟菈，如果此时为满协奏（海墟buff等情况），绯雪/穗穗会吃掉协奏导致洛瑟菈没有变奏入场发呆的问题。",
+          "author": "楽山",
+          "version": "1.1.2",
+          "team": "Hiyuki, Lucilla, Suisui",
+          "members": [
+            "Hiyuki",
+            "Lucilla",
+            "Suisui"
+          ],
+          "size": 38869,
+          "sizeFormatted": "37.96 KB",
+          "timestamp": 1798026308,
+          "modifiedAt": "2026-12-23T11:45:08.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Suisui",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 270
+              },
+              {
+                "char": "Lucilla",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 161
+              },
+              {
+                "char": "Hiyuki",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 127
+              }
+            ],
+            "notes": "绯洛穗启动3居循环4居轴\n实机已跑通。v1.1.0 优化：\n1. 绯雪启动轴缩短为 A3→处决(有提示时)/闪避→EE→三居合→重击→R2，开场容错更高\n2. 穗穗启动轴强化E被打断会补按，确认放出才往下走\n3. 穗穗循环轴：回路满了R没亮会继续打到亮；没攒满三格时改普攻；放R前协奏不够先补\n4. 绯雪R2打死怪后先等下一波再切穗穗，不再愣住\n5. 洛瑟拉长按E按录屏校准到完美焦距(0.95s)，对焦期间连点R，回路一满马上开R\n6. 洛瑟拉变奏入场更早按E；变身结束协奏满就切绯雪，不再多A一下\nv1.1.1 优化：\n1. 洛瑟拉对焦成功后等追光结算完(约0.9s)再开R，不再打断追光少拿协奏，保证绯雪能变奏入场\n2. 洛瑟拉判断R是否放出更严格，被特效挡住画面不会误判成已放出而停按R\n3. 洛瑟拉回场时如果还在变身(追忆)状态，会自动长按攻击把照片打完退出，再正常交棒\n4. 修复R刚好在超时前放出时不打变身段、带着变身状态下场的问题\nv1.1.2 更新：\n修复了穗穗（中途借绯雪入场一次）→ 洛瑟菈，如果此时为满协奏（海墟buff等情况），绯雪/穗穗会吃掉协奏导致洛瑟菈没有变奏入场发呆的问题。"
           }
         },
         {
@@ -2661,7 +2782,7 @@
         "Shorekeeper",
         "Suoming"
       ],
-      "totalCodes": 3,
+      "totalCodes": 4,
       "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Hsin_Shorekeeper_Suoming.json",
       "codes": [
         {
@@ -2770,6 +2891,60 @@
               }
             ],
             "notes": "心锁守轮椅轴\n实机已跑通，容错很多，复现简单\n备注：轻云/新的心套装皆可"
+          }
+        },
+        {
+          "filename": "Hsin_Shorekeeper_Suoming_楽山_2.0.1.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Hsin_Shorekeeper_Suoming_%E6%A5%BD%E5%B1%B1_2.0.1.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Hsin_Shorekeeper_Suoming_%E6%A5%BD%E5%B1%B1_2.0.1.zip",
+          "name": "Hsin_Shorekeeper_Suoming",
+          "description": "心锁守轮椅轴\n样本：61心01锁21守\n共效：心125锁（轻云/新的心套装皆可）130守260\n位置：一号位守岸人 二号位锁瞑 三号位心\n实机已跑通，容错很多，复现简单\nv2.0.1 更新：\n修复了战斗结束后角色还会继续攻击、不会及时停止的问题。",
+          "author": "楽山",
+          "version": "2.0.1",
+          "team": "Hsin, Shorekeeper, Suoming",
+          "members": [
+            "Hsin",
+            "Shorekeeper",
+            "Suoming"
+          ],
+          "size": 68864,
+          "sizeFormatted": "67.25 KB",
+          "timestamp": 1798026308,
+          "modifiedAt": "2026-12-23T11:45:08.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "ShoreKeeper",
+                "chain": 2,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 260
+              },
+              {
+                "char": "Suoming",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 130
+              },
+              {
+                "char": "Hsin",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 125
+              }
+            ],
+            "notes": "心锁守轮椅轴\n实机已跑通，容错很多，复现简单\n备注：轻云/新的心套装皆可\nv2.0.1 更新：\n修复了战斗结束后角色还会继续攻击、不会及时停止的问题。"
           }
         },
         {
@@ -2955,6 +3130,73 @@
               }
             ],
             "notes": "景莫守极速轮切合轴（守岸人合轴接力 + 莫特斐出场A/强化E/满协奏凶鹭 + 景燃四重击与自动处决）\n持宏：景燃。建议 1 号位站景燃开局（开局景->闪切莫触发出场A->切守，0 延迟蹭协奏）。\n启动轴：守 A1A2 -> E -> 2A满回路 -> 重击1 -> R -> [合轴莫A+E回守] -> 3A闪AZ -> Q -> 变奏莫 -> 莫强化E -> R -> A+E打满协奏 -> 无常凶鹭Q -> 变奏景 -> 景Q -> R -> 按住左键四重击(含安全窗口自动处决) -> 满协奏补能 -> 变奏守。\n循环轴：守变奏入场 -> A1A2 -> E -> [合轴莫(出场A+E) -> 景(吃球+E/短A补能) -> 闪切莫(出场A) -> 回守] -> 2A满回路 -> 重击 -> Q -> R -> 变奏莫 -> 莫 -> 景 -> 变奏守。\n提醒：画面 16:9、默认键位、HUD 不缩放、稳定 60 帧及以上；莫特斐推荐轻云出月+无常凶鹭，无严格武器限制。"
+          }
+        }
+      ]
+    },
+    {
+      "team": "Jinhsi, Verina, Yuanwu",
+      "slug": "Jinhsi_Verina_Yuanwu",
+      "members": [
+        "Jinhsi",
+        "Verina",
+        "Yuanwu"
+      ],
+      "totalCodes": 1,
+      "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Jinhsi_Verina_Yuanwu.json",
+      "codes": [
+        {
+          "filename": "Jinhsi_Verina_Yuanwu_日不够帝国_1.0.7.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Jinhsi_Verina_Yuanwu_%E6%97%A5%E4%B8%8D%E5%A4%9F%E5%B8%9D%E5%9B%BD_1.0.7.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Jinhsi_Verina_Yuanwu_%E6%97%A5%E4%B8%8D%E5%A4%9F%E5%B8%9D%E5%9B%BD_1.0.7.zip",
+          "name": "Jinhsi_Verina_Yuanwu",
+          "description": "今武门（今汐/维里奈/渊武）轴\n场景：矩阵/深塔\n样本：11今汐 50维里奈 60渊武\n位置：不限\n共效：今汐120 维里奈261 渊武126\n武器：维里奈 奇幻变奏 2精\n奶套维里奈+高天套渊武\n启动轴：今汐A到E技能高亮解锁后E→切渊武EQ→切维里奈ERQ→切今汐EQ→切维里奈跳A到协奏值满→切今汐A到龙喷解锁放龙喷\n循环轴：维里奈Intro→切渊武E→切今汐A到E技能高亮解锁后E→切维里奈E→切今汐E→切维里奈跳A到协奏值满→切今汐R+龙喷→切维里奈→切渊武EQ→切今汐A到E技能高亮解锁后E→切维里奈ERQ→切今汐EQ→切维里奈跳A到协奏值满→切今汐A到龙喷解锁放龙喷\nv1.0.5：①今汐 R 每次龙喷【前】和【后】都查一遍解锁没，亮了就放；R 亮不亮改读 box_liberation 白色占比≥0.12（避免 CD 倒计时数字被当成亮）\n②连 A 连贯：普攻点击间隔 0.20→0.10；E 图标阈值 0.85→0.90（CD 数字不再误认成逐天取月）；凌霄第4段判据在图标认不出时不再 0.8 秒就放弃\nv1.0.4：今汐 R 每次龙喷前有解锁就放；处决按实机修正（按 F 后是破弱，HUD 不隐藏，等满 1.6s 再切）\nv1.0.3：切人前看处决（F/谐度破坏）；v1.0.2：按文字轴对齐（启动轴维里奈也跳A到协奏值满）；v1.0.1：修 E 在 CD 时站街发呆\n提醒：画面 16:9、默认键位、HUD 不缩放；实机出问题先按 F8 再关自动战斗\n备注：编队随意，代码按角色切人",
+          "author": "日不够帝国",
+          "version": "1.0.7",
+          "team": "Jinhsi, Verina, Yuanwu",
+          "members": [
+            "Jinhsi",
+            "Verina",
+            "Yuanwu"
+          ],
+          "size": 44500,
+          "sizeFormatted": "43.46 KB",
+          "timestamp": 1797611535,
+          "modifiedAt": "2026-12-18T16:32:15.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": true,
+            "members": [
+              {
+                "char": "Jinhsi",
+                "chain": 1,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 120
+              },
+              {
+                "char": "Verina",
+                "chain": 5,
+                "weapon": "other",
+                "weapon_name": "奇幻变奏",
+                "refine": 2,
+                "er": 261
+              },
+              {
+                "char": "Yuanwu",
+                "chain": 6,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 126
+              }
+            ],
+            "notes": "今武门（今汐/维里奈/渊武）轴\n奶套维里奈+高天套渊武\n启动轴：今汐A到E技能高亮解锁后E→切渊武EQ→切维里奈ERQ→切今汐EQ→切维里奈跳A到协奏值满→切今汐A到龙喷解锁放龙喷\n循环轴：维里奈Intro→切渊武E→切今汐A到E技能高亮解锁后E→切维里奈E→切今汐E→切维里奈跳A到协奏值满→切今汐R+龙喷→切维里奈→切渊武EQ→切今汐A到E技能高亮解锁后E→切维里奈ERQ→切今汐EQ→切维里奈跳A到协奏值满→切今汐A到龙喷解锁放龙喷\nv1.0.5：①今汐 R 每次龙喷【前】和【后】都查一遍解锁没，亮了就放；R 亮不亮改读 box_liberation 白色占比≥0.12（避免 CD 倒计时数字被当成亮）\n②连 A 连贯：普攻点击间隔 0.20→0.10；E 图标阈值 0.85→0.90（CD 数字不再误认成逐天取月）；凌霄第4段判据在图标认不出时不再 0.8 秒就放弃\nv1.0.4：今汐 R 每次龙喷前有解锁就放；处决按实机修正（按 F 后是破弱，HUD 不隐藏，等满 1.6s 再切）\nv1.0.3：切人前看处决（F/谐度破坏）；v1.0.2：按文字轴对齐（启动轴维里奈也跳A到协奏值满）；v1.0.1：修 E 在 CD 时站街发呆\n提醒：画面 16:9、默认键位、HUD 不缩放；实机出问题先按 F8 再关自动战斗\n备注：编队随意，代码按角色切人"
           }
         }
       ]
@@ -3232,9 +3474,64 @@
         "Rover",
         "Zani"
       ],
-      "totalCodes": 2,
+      "totalCodes": 3,
       "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Phoebe_Rover_Zani.json",
       "codes": [
+        {
+          "filename": "Phoebe_Rover_Zani_-_4终夜3终夜循环_北燕晨曦_1.1.2.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Phoebe_Rover_Zani_-_4%E7%BB%88%E5%A4%9C3%E7%BB%88%E5%A4%9C%E5%BE%AA%E7%8E%AF_%E5%8C%97%E7%87%95%E6%99%A8%E6%9B%A6_1.1.2.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Phoebe_Rover_Zani_-_4%E7%BB%88%E5%A4%9C3%E7%BB%88%E5%A4%9C%E5%BE%AA%E7%8E%AF_%E5%8C%97%E7%87%95%E6%99%A8%E6%9B%A6_1.1.2.zip",
+          "name": "Phoebe_Rover_Zani_-_4终夜3终夜循环",
+          "description": "【使用说明】\n场景：矩阵/深塔\n样本：01赞妮 01菲比 61光主\n位置：1号位赞妮 2号位菲比 3号位光主\n共效：赞妮125 菲比125 光主125\n修改自芝士奶酪的1.1.1 ai修复了复读菲比战技的错误 并在本机1080p下复现成功 推荐只打宝箱怪",
+          "author": "北燕晨曦",
+          "version": "1.1.2",
+          "team": "Phoebe, Rover, Zani",
+          "members": [
+            "Phoebe",
+            "Rover",
+            "Zani"
+          ],
+          "size": 97428,
+          "sizeFormatted": "95.14 KB",
+          "timestamp": 1797611689,
+          "modifiedAt": "2026-12-18T16:34:49.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Zani",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 125
+              },
+              {
+                "char": "Phoebe",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 125
+              },
+              {
+                "char": "Rover",
+                "form": "spectro",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 125
+              }
+            ],
+            "notes": "【使用说明】\n修改自芝士奶酪的1.1.1 ai修复了复读菲比战技的错误 并在本机1080p下复现成功 推荐只打宝箱怪"
+          }
+        },
         {
           "filename": "Phoebe_Rover_Zani_EEEEEEEEdison_1.0.0.zip",
           "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Phoebe_Rover_Zani_EEEEEEEEdison_1.0.0.zip",
