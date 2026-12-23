@@ -3,7 +3,7 @@
   "pageUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main",
   "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams.json",
   "totalTeams": 55,
-  "totalCodes": 77,
+  "totalCodes": 79,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -2195,7 +2195,7 @@
         "Lucilla",
         "Suisui"
       ],
-      "totalCodes": 5,
+      "totalCodes": 6,
       "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Hiyuki_Lucilla_Suisui.json",
       "codes": [
         {
@@ -2358,6 +2358,60 @@
               }
             ],
             "notes": "绯洛穗启动3居循环4居轴\n实机已跑通。v1.1.0 优化：\n1. 绯雪启动轴缩短为 A3→处决(有提示时)/闪避→EE→三居合→重击→R2，开场容错更高\n2. 穗穗启动轴强化E被打断会补按，确认放出才往下走\n3. 穗穗循环轴：回路满了R没亮会继续打到亮；没攒满三格时改普攻；放R前协奏不够先补\n4. 绯雪R2打死怪后先等下一波再切穗穗，不再愣住\n5. 洛瑟拉长按E按录屏校准到完美焦距(0.95s)，对焦期间连点R，回路一满马上开R\n6. 洛瑟拉变奏入场更早按E；变身结束协奏满就切绯雪，不再多A一下\nv1.1.1 优化：\n1. 洛瑟拉对焦成功后等追光结算完(约0.9s)再开R，不再打断追光少拿协奏，保证绯雪能变奏入场\n2. 洛瑟拉判断R是否放出更严格，被特效挡住画面不会误判成已放出而停按R\n3. 洛瑟拉回场时如果还在变身(追忆)状态，会自动长按攻击把照片打完退出，再正常交棒\n4. 修复R刚好在超时前放出时不打变身段、带着变身状态下场的问题"
+          }
+        },
+        {
+          "filename": "Hiyuki_Lucilla_Suisui_楽山_1.1.2.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Hiyuki_Lucilla_Suisui_%E6%A5%BD%E5%B1%B1_1.1.2.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Hiyuki_Lucilla_Suisui_%E6%A5%BD%E5%B1%B1_1.1.2.zip",
+          "name": "Hiyuki_Lucilla_Suisui",
+          "description": "绯洛穗启动3居循环4居轴\n样本：61绯雪00洛00穗\n共效：绯雪127洛瑟拉161穗穗270\n位置：一号位穗穗 二号位洛瑟拉 三号位绯雪\n实机已跑通。v1.1.0 优化：\n1. 绯雪启动轴缩短为 A3→处决(有提示时)/闪避→EE→三居合→重击→R2，开场容错更高\n2. 穗穗启动轴强化E被打断会补按，确认放出才往下走\n3. 穗穗循环轴：回路满了R没亮会继续打到亮；没攒满三格时改普攻；放R前协奏不够先补\n4. 绯雪R2打死怪后先等下一波再切穗穗，不再愣住\n5. 洛瑟拉长按E按录屏校准到完美焦距(0.95s)，对焦期间连点R，回路一满马上开R\n6. 洛瑟拉变奏入场更早按E；变身结束协奏满就切绯雪，不再多A一下\nv1.1.1 优化：\n1. 洛瑟拉对焦成功后等追光结算完(约0.9s)再开R，不再打断追光少拿协奏，保证绯雪能变奏入场\n2. 洛瑟拉判断R是否放出更严格，被特效挡住画面不会误判成已放出而停按R\n3. 洛瑟拉回场时如果还在变身(追忆)状态，会自动长按攻击把照片打完退出，再正常交棒\n4. 修复R刚好在超时前放出时不打变身段、带着变身状态下场的问题\nv1.1.2 更新：\n修复了穗穗（中途借绯雪入场一次）→ 洛瑟菈，如果此时为满协奏（海墟buff等情况），绯雪/穗穗会吃掉协奏导致洛瑟菈没有变奏入场发呆的问题。",
+          "author": "楽山",
+          "version": "1.1.2",
+          "team": "Hiyuki, Lucilla, Suisui",
+          "members": [
+            "Hiyuki",
+            "Lucilla",
+            "Suisui"
+          ],
+          "size": 38869,
+          "sizeFormatted": "37.96 KB",
+          "timestamp": 1798026308,
+          "modifiedAt": "2026-12-23T11:45:08.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "Suisui",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 270
+              },
+              {
+                "char": "Lucilla",
+                "chain": 0,
+                "weapon": "any",
+                "weapon_name": "",
+                "refine": null,
+                "er": 161
+              },
+              {
+                "char": "Hiyuki",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 127
+              }
+            ],
+            "notes": "绯洛穗启动3居循环4居轴\n实机已跑通。v1.1.0 优化：\n1. 绯雪启动轴缩短为 A3→处决(有提示时)/闪避→EE→三居合→重击→R2，开场容错更高\n2. 穗穗启动轴强化E被打断会补按，确认放出才往下走\n3. 穗穗循环轴：回路满了R没亮会继续打到亮；没攒满三格时改普攻；放R前协奏不够先补\n4. 绯雪R2打死怪后先等下一波再切穗穗，不再愣住\n5. 洛瑟拉长按E按录屏校准到完美焦距(0.95s)，对焦期间连点R，回路一满马上开R\n6. 洛瑟拉变奏入场更早按E；变身结束协奏满就切绯雪，不再多A一下\nv1.1.1 优化：\n1. 洛瑟拉对焦成功后等追光结算完(约0.9s)再开R，不再打断追光少拿协奏，保证绯雪能变奏入场\n2. 洛瑟拉判断R是否放出更严格，被特效挡住画面不会误判成已放出而停按R\n3. 洛瑟拉回场时如果还在变身(追忆)状态，会自动长按攻击把照片打完退出，再正常交棒\n4. 修复R刚好在超时前放出时不打变身段、带着变身状态下场的问题\nv1.1.2 更新：\n修复了穗穗（中途借绯雪入场一次）→ 洛瑟菈，如果此时为满协奏（海墟buff等情况），绯雪/穗穗会吃掉协奏导致洛瑟菈没有变奏入场发呆的问题。"
           }
         },
         {
@@ -2728,7 +2782,7 @@
         "Shorekeeper",
         "Suoming"
       ],
-      "totalCodes": 3,
+      "totalCodes": 4,
       "jsonUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/teams/Hsin_Shorekeeper_Suoming.json",
       "codes": [
         {
@@ -2837,6 +2891,60 @@
               }
             ],
             "notes": "心锁守轮椅轴\n实机已跑通，容错很多，复现简单\n备注：轻云/新的心套装皆可"
+          }
+        },
+        {
+          "filename": "Hsin_Shorekeeper_Suoming_楽山_2.0.1.zip",
+          "downloadUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Hsin_Shorekeeper_Suoming_%E6%A5%BD%E5%B1%B1_2.0.1.zip",
+          "rawUrl": "https://raw.githubusercontent.com/wk321425/coco-ww-char-code/main/codes/Hsin_Shorekeeper_Suoming_%E6%A5%BD%E5%B1%B1_2.0.1.zip",
+          "name": "Hsin_Shorekeeper_Suoming",
+          "description": "心锁守轮椅轴\n样本：61心01锁21守\n共效：心125锁（轻云/新的心套装皆可）130守260\n位置：一号位守岸人 二号位锁瞑 三号位心\n实机已跑通，容错很多，复现简单\nv2.0.1 更新：\n修复了战斗结束后角色还会继续攻击、不会及时停止的问题。",
+          "author": "楽山",
+          "version": "2.0.1",
+          "team": "Hsin, Shorekeeper, Suoming",
+          "members": [
+            "Hsin",
+            "Shorekeeper",
+            "Suoming"
+          ],
+          "size": 68864,
+          "sizeFormatted": "67.25 KB",
+          "timestamp": 1798026308,
+          "modifiedAt": "2026-12-23T11:45:08.000Z",
+          "details": {
+            "version": 1,
+            "scenes": [
+              "matrix",
+              "tower"
+            ],
+            "any_slot": false,
+            "members": [
+              {
+                "char": "ShoreKeeper",
+                "chain": 2,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 260
+              },
+              {
+                "char": "Suoming",
+                "chain": 0,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 130
+              },
+              {
+                "char": "Hsin",
+                "chain": 6,
+                "weapon": "signature",
+                "weapon_name": "",
+                "refine": 1,
+                "er": 125
+              }
+            ],
+            "notes": "心锁守轮椅轴\n实机已跑通，容错很多，复现简单\n备注：轻云/新的心套装皆可\nv2.0.1 更新：\n修复了战斗结束后角色还会继续攻击、不会及时停止的问题。"
           }
         },
         {
